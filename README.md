@@ -6,6 +6,7 @@ it reruns every chart in the video, so you can check our numbers and change the 
 | Paper | Video | Notebook |
 |---|---|---|
 | Michaud & Michaud (2007), "Estimation Error and Portfolio Optimization: A Resampling Solution" | [watch](https://youtu.be/3YUI3He82Bg) | [michaud-2007](michaud-2007/michaud-2007.ipynb) |
+| Shetty, Musa & Brédart (2022), "Bankruptcy Prediction Using Machine Learning Techniques" | [watch](https://youtu.be/kOT9-0kOk_U) | [shetty-2022](shetty-2022/shetty-2022.ipynb) |
 
 Run a notebook: `pip install -r <folder>/requirements.txt`, then open it in Jupyter. Results that come from
 simulations will differ slightly from run to run.
