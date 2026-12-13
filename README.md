@@ -1,0 +1,14 @@
+# The Finance Daily Digest: paper notebooks
+
+One finance paper at a time: rebuilt, tested and judged. Each folder holds the notebook behind one episode:
+it reruns every chart in the video, so you can check our numbers and change the assumptions yourself.
+
+| Paper | Video | Notebook |
+|---|---|---|
+| Michaud & Michaud (2007), "Estimation Error and Portfolio Optimization: A Resampling Solution" | coming soon | [michaud-2007](michaud-2007/michaud-2007.ipynb) |
+
+Run a notebook: `pip install -r <folder>/requirements.txt`, then open it in Jupyter. Results that come from
+simulations will differ slightly from run to run.
+
+The input data in each notebook comes from the paper it reproduces, credited at the top of the notebook.
+Information only, not investment advice.
